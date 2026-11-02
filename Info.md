@@ -23,3 +23,17 @@ Interaktive UI-animationer, onboarding, micro-interactions, spil-lignende animat
 
 
 ## Spline:
+###  Hvilken teknologi bygger systemet på?
+Spline er et browserbaseret 3D-designværktøj, der bygger på WebGL og Three.js-lignende rendering til interaktive 3D-scener.
+
+### Hvordan implementeres det i DOMén?
+Indlejres typisk via <iframe>, Web Component eller React-komponent, som renderer en WebGL-scene.
+
+### Er der et API eller Library der kan hjælpe impementation?
+Ja. Spline Runtime API giver adgang til objekter, events og interaktioner fra JavaScript og React.
+
+### Hvilke muligheder er der for implementation?
+Interaktive 3D-produkter, landing pages, produktvisualiseringer, configurators og immersive oplevelser.
+
+### Hvilke hosting muligheder er der i forbindelse med systemet?
+Scener kan hostes på Splines egen cloud-platform eller eksporteres og hostes på eget webhotel/CDN.
