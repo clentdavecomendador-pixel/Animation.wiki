@@ -37,3 +37,20 @@ Interaktive 3D-produkter, landing pages, produktvisualiseringer, configurators o
 
 ### Hvilke hosting muligheder er der i forbindelse med systemet?
 Scener kan hostes på Splines egen cloud-platform eller eksporteres og hostes på eget webhotel/CDN.
+
+
+## Lottiefiles:
+### Hvilken teknologi bygger systemet på?
+Lottie bygger på Adobe After Effects-animationer eksporteret via Bodymovin som JSON-filer. Afspilles via Lottie runtime.
+
+### Hvordan implementeres det i DOMén?
+Renderer som SVG, Canvas eller HTML afhængigt af biblioteket. Indsættes som et DOM-element eller komponent.
+
+### Er der et API eller Library der kan hjælpe impementation?
+Ja. Lottie Web (lottie-web), React Lottie, React Native Lottie, Flutter Lottie m.fl.
+
+### Hvilke muligheder er der for implementation?
+Loading animations, ikoner, onboarding, marketing-animationer og letvægts-animationer på tværs af platforme.
+
+### Hvilke hosting muligheder er der i forbindelse med systemet?
+JSON-filer kan hostes via LottieFiles CDN, Azure, AWS, Vercel, Netlify eller egen server.
